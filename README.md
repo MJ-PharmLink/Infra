@@ -3,8 +3,8 @@
 중소 제약 유통 ERP **PharmLink**를 AWS에 배포하는 인프라 코드(Terraform) 저장소입니다.
 백엔드(Spring Boot)는 ECS Fargate, 프론트(React + Vite)는 S3 + CloudFront로 서비스합니다.
 
-- 데모: https://d2bbn94lai6m55.cloudfront.net (비용을 줄이려고 백엔드와 DB는 시연·작업 시간에만 켭니다)
-- 운영 기간: 2026.11.16 ~ 12.03 (이후 `terraform destroy`로 전체 삭제)
+- 데모: `https://d2bbn94lai6m55.cloudfront.net` (운영 종료로 지금은 접속되지 않습니다)
+- 운영 기간: 2026.11.16 ~ 11.30 (11.30에 `terraform destroy`로 AWS 자원 전체 삭제)
 - 관련 저장소: [Backend](https://github.com/MJ-PharmLink/Backend) · [Frontend](https://github.com/MJ-PharmLink/Frontend)
 
 ## 구성도
